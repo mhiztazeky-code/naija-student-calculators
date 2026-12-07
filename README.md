@@ -5,6 +5,12 @@ with no dependencies. Built for the questions students ask every
 admission and exam season on education blogs like Schoolblog, and
 written so any blogger, school, or developer can reuse them freely
 under the MIT licence.
+## Try it in your browser
+
+No Python needed: open the calculators as a web page and use them
+right away.
+
+**[Try the Naija Student Calculators in your browser](https://muse.ai/s/naija-student-calculators-xsxf73wwxmdbny/V0SLIrB3pOLqqjWKIgDV01Jy7TrTBQb9rprbjlYXt1w)**
 
 ## What it does
 
