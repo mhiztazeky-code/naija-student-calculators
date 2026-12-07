@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naija-student-calculators"
+version = "0.1.0"
+description = "Free, dependency-free calculators for Nigerian students: CGPA, JAMB aggregate, and WAEC grade points."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Godswill Nzekwe" }]
+requires-python = ">=3.9"
+keywords = ["nigeria", "cgpa", "jamb", "waec", "education", "calculator"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
